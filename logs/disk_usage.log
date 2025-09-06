@@ -1,0 +1,56 @@
+Disk usage report on Mon Sep  1 12:01:54 PM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  1.3M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   11G   13G  46% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   12K  386M   1% /run/user/1000
+overlay                             24G   11G   13G  46% /var/lib/docker/overlay2/e0bb3d449df3f49001a78913eea9317a884dd46460a81ac8469671859eb1c310/merged
+----------------------------------------
+Disk usage report on Tue Sep  2 06:00:01 AM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  1.3M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   11G   13G  46% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   12K  386M   1% /run/user/1000
+overlay                             24G   11G   13G  46% /var/lib/docker/overlay2/e0bb3d449df3f49001a78913eea9317a884dd46460a81ac8469671859eb1c310/merged
+----------------------------------------
+Disk usage report on Wed Sep  3 06:00:01 AM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  1.7M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   16G  7.2G  68% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   12K  386M   1% /run/user/1000
+----------------------------------------
+Disk usage report on Thu Sep  4 06:00:01 AM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  1.8M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   17G  5.5G  76% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   12K  386M   1% /run/user/1000
+----------------------------------------
+Disk usage report on Fri Sep  5 06:00:01 AM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  1.8M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   17G  5.5G  76% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   12K  386M   1% /run/user/1000
+----------------------------------------
+Disk usage report on Sat Sep  6 06:00:01 AM +08 2025
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              386M  2.2M  384M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G   19G  3.4G  86% /
+tmpfs                              1.9G     0  1.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          2.0G  192M  1.6G  11% /boot
+tmpfs                              386M   16K  386M   1% /run/user/1000
+----------------------------------------
